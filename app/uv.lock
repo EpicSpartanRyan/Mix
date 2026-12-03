@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.14"
 resolution-markers = [
     "sys_platform == 'win32'",
@@ -855,7 +855,7 @@ requires-dist = [
     { name = "mysqlclient", specifier = ">=2.3.0" },
     { name = "paho-mqtt", specifier = ">=2.1.0" },
     { name = "polars", specifier = ">=1.44.2" },
-    { name = "pymilvus", specifier = ">=3.0.2" },
+    { name = "pymilvus", specifier = ">=3.0.4" },
     { name = "pymysql", specifier = ">=1.2.3" },
     { name = "redis", specifier = ">=8.1.0" },
     { name = "sqlmodel", specifier = ">=0.0.47" },
@@ -1390,10 +1390,11 @@ wheels = [
 
 [[package]]
 name = "pymilvus"
-version = "3.0.2"
+version = "3.0.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools" },
+    { name = "dnspython" },
     { name = "grpcio" },
     { name = "orjson" },
     { name = "pandas" },
@@ -1401,9 +1402,9 @@ dependencies = [
     { name = "python-dotenv" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bb/27/2707d1dba764495f3d54ae75a28e07f9e6090da224598df3551153ce07f2/pymilvus-3.0.2.tar.gz", hash = "sha256:607ac1bcc96719c1716e0027d4a59c6411ad783fb934cbe0618b6d6c0831550d", size = 376724, upload-time = "2026-09-18T08:54:14.014Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/4f/c41c45f5b968c3b0ad5eb96cbf0632b9eea918e469e5826138ad91307126/pymilvus-3.0.4.tar.gz", hash = "sha256:72bcfb5abed1bcbf6b7633bf20456435c301726c4060e014f73f84adfd76c203", size = 400734, upload-time = "2026-11-30T09:26:01.232Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/88/76/7155ce419d3a4525571b27e317c80b2f69b874ce75bdecfb9ffe3fe3b6ab/pymilvus-3.0.2-py3-none-any.whl", hash = "sha256:0ec7ca3a7d24d2ce13b2610c577f0978b08f461176222ea4dc1440375efc1cea", size = 417694, upload-time = "2026-09-18T08:54:12.848Z" },
+    { url = "https://files.pythonhosted.org/packages/80/9d/b60c2786e3359fbbab804edef2698f4fd9329ec1800aabff12e5da1651ae/pymilvus-3.0.4-py3-none-any.whl", hash = "sha256:a6a79837926cac05189d3930f6c40eec217dce75def3d4d89414fd0c130ec603", size = 442141, upload-time = "2026-11-30T09:25:59.911Z" },
 ]
 
 [[package]]
